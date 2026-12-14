@@ -17,4 +17,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/vihaan56/Leetcode-Grind/tree/master/1844-replace-all-digits-with-characters) |
+## Math
+|  |
+| ------- |
+| [3536-maximum-product-of-two-digits](https://github.com/vihaan56/Leetcode-Grind/tree/master/3536-maximum-product-of-two-digits) |
+## Sorting
+|  |
+| ------- |
+| [3536-maximum-product-of-two-digits](https://github.com/vihaan56/Leetcode-Grind/tree/master/3536-maximum-product-of-two-digits) |
 <!---LeetCode Topics End-->
