@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/vihaan56/Leetcode-Grind/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/vihaan56/Leetcode-Grind/tree/master/2295-replace-elements-in-an-array) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/vihaan56/Leetcode-Grind/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/vihaan56/Leetcode-Grind/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -35,4 +36,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/vihaan56/Leetcode-Grind/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/vihaan56/Leetcode-Grind/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/vihaan56/Leetcode-Grind/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
