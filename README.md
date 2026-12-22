@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/vihaan56/Leetcode-Grind/tree/master/0001-two-sum) |
 | [0053-maximum-subarray](https://github.com/vihaan56/Leetcode-Grind/tree/master/0053-maximum-subarray) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/vihaan56/Leetcode-Grind/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [2104-sum-of-subarray-ranges](https://github.com/vihaan56/Leetcode-Grind/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/vihaan56/Leetcode-Grind/tree/master/2295-replace-elements-in-an-array) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/vihaan56/Leetcode-Grind/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/vihaan56/Leetcode-Grind/tree/master/0053-maximum-subarray) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/vihaan56/Leetcode-Grind/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/vihaan56/Leetcode-Grind/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Enumeration
 |  |
