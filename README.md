@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/vihaan56/Leetcode-Grind/tree/master/0001-two-sum) |
 | [2104-sum-of-subarray-ranges](https://github.com/vihaan56/Leetcode-Grind/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/vihaan56/Leetcode-Grind/tree/master/2295-replace-elements-in-an-array) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/vihaan56/Leetcode-Grind/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -11,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/vihaan56/Leetcode-Grind/tree/master/0001-two-sum) |
 | [2295-replace-elements-in-an-array](https://github.com/vihaan56/Leetcode-Grind/tree/master/2295-replace-elements-in-an-array) |
 ## Simulation
 |  |
