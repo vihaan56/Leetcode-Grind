@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/vihaan56/Leetcode-Grind/tree/master/0001-two-sum) |
+| [0242-valid-anagram](https://github.com/vihaan56/Leetcode-Grind/tree/master/0242-valid-anagram) |
 | [2295-replace-elements-in-an-array](https://github.com/vihaan56/Leetcode-Grind/tree/master/2295-replace-elements-in-an-array) |
 ## Simulation
 |  |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/vihaan56/Leetcode-Grind/tree/master/0242-valid-anagram) |
 | [1844-replace-all-digits-with-characters](https://github.com/vihaan56/Leetcode-Grind/tree/master/1844-replace-all-digits-with-characters) |
 ## Math
 |  |
@@ -32,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/vihaan56/Leetcode-Grind/tree/master/0242-valid-anagram) |
 | [3536-maximum-product-of-two-digits](https://github.com/vihaan56/Leetcode-Grind/tree/master/3536-maximum-product-of-two-digits) |
 ## Dynamic Programming
 |  |
