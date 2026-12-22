@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/vihaan56/Leetcode-Grind/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/vihaan56/Leetcode-Grind/tree/master/0242-valid-anagram) |
 | [1844-replace-all-digits-with-characters](https://github.com/vihaan56/Leetcode-Grind/tree/master/1844-replace-all-digits-with-characters) |
 ## Math
@@ -61,5 +62,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/vihaan56/Leetcode-Grind/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/vihaan56/Leetcode-Grind/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
