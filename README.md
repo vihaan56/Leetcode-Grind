@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/vihaan56/Leetcode-Grind/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/vihaan56/Leetcode-Grind/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0242-valid-anagram](https://github.com/vihaan56/Leetcode-Grind/tree/master/0242-valid-anagram) |
+| [1796-second-largest-digit-in-a-string](https://github.com/vihaan56/Leetcode-Grind/tree/master/1796-second-largest-digit-in-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/vihaan56/Leetcode-Grind/tree/master/2295-replace-elements-in-an-array) |
 ## Simulation
 |  |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/vihaan56/Leetcode-Grind/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/vihaan56/Leetcode-Grind/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/vihaan56/Leetcode-Grind/tree/master/0242-valid-anagram) |
+| [1796-second-largest-digit-in-a-string](https://github.com/vihaan56/Leetcode-Grind/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/vihaan56/Leetcode-Grind/tree/master/1844-replace-all-digits-with-characters) |
 | [3894-traffic-signal-color](https://github.com/vihaan56/Leetcode-Grind/tree/master/3894-traffic-signal-color) |
 ## Math
